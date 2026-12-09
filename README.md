@@ -27,3 +27,4 @@ Inspired by Kevin Burk
 - [Tomato beef soup (罗宋汤)](./Tomato_Beef_Soup.md)
 - [Tomato Bisque](./Tomato_Bisque.md)
 - [Tuna dip](./Tuna_Dip.md)
+- [Vanilla Maple Frozen Yogurt](./Vanilla_Maple_Frozen_Yogurt.md)
